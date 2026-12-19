@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <rect width="880" height="340" rx="22" fill="#F5F5F7"/>
+  <rect x="20" y="20" width="840" height="54" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <rect x="36" y="33" width="28" height="28" rx="8" fill="#16a34a"/>
+  <path d="M7 5L7 17L11 17L11 9L7 9M14 9L14 18L11 19M14 5L14.5 5" transform="translate(38 35) scale(1)" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F">Django Hardener</text>
+  <text x="76" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">DEBUG=True · ALLOWED_HOSTS=['*'] · @csrf_exempt · mark_safe(f'') · Insecure Cookies</text>
+  <rect x="716" y="34" width="128" height="26" rx="13" fill="#0071E3"/>
+  <text x="780" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Audit Django Code</text>
+  <rect x="20" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Files</text>
+  <text x="36" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#1D1D1F" font-variant-numeric="tabular-nums">36</text>
+  <rect x="234" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="250" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Django Risks</text>
+  <text x="250" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#D70015" font-variant-numeric="tabular-nums">5</text>
+  <rect x="448" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="464" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Hosts</text>
+  <text x="464" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#0071E3" font-variant-numeric="tabular-nums">Pinned Allowlist</text>
+  <rect x="662" y="88" width="198" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="678" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">HSTS</text>
+  <text x="678" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#248A3D" font-variant-numeric="tabular-nums">31536000s</text>
+  <rect x="20" y="176" width="840" height="144" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="38" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D70015">settings.py:4:1 — DJANGO_DEBUG_TRUE_IN_SETTINGS (DEBUG = True)</text>
+  <text x="38" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">settings.py:5:1 — DJANGO_WILDCARD_ALLOWED_HOSTS (ALLOWED_HOSTS = ['*'])</text>
+  <text x="38" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">views.py:12:1 — DJANGO_MARK_SAFE_INTERPOLATION_XSS (mark_safe(f'...'))</text>
+  <text x="38" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#248A3D">SETTINGS READY — DEBUG=False · SECURE_HSTS_SECONDS=31536000 · HttpOnly+Secure</text>
+</svg>
